@@ -1,0 +1,10 @@
+.emojiPicker {
+    display: flex;
+    gap: 8px;
+    cursor: pointer;
+  }
+  
+  .emojiPicker span {
+    font-size: 24px;
+  }
+  
